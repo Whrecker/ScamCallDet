@@ -1,6 +1,6 @@
-# SW Call Recorder
+# Used SW Call Recorder (https://github.com/synapticweb/CallRecorder) as a base
 
-SW Call Recorder is an Android application that automatically records phone calls based on user selected phone numbers.
+SW  Call Recorder is an Android application that automatically records phone calls based on user selected phone numbers.
 It has the following main features:
 
 - The phone numbers are organized into contacts.
